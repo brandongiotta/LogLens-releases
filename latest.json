@@ -1,8 +1,8 @@
 {
-    "version":  "1.6.7",
-    "installer_url":  "https://github.com/brandongiotta/LogLens-releases/releases/download/v1.6.7/LogLens_for_O_Series_Setup_1_6_7.msi",
-    "notes":  "What\u0027s new in 1.6.7:\n- Makes extracted response tables sortable while keeping line numbers in natural numeric order and using line number as the secondary key for other columns.\n- Orders flexible fields by Code 1–100, Date 1–10, and Numeric 1–50 instead of their display names, with matching behavior in embedded and pop-out tables.\n- Normalizes O Series responses whose ApplicationData logging fragment follows the main response as a second top-level XML element.\n- Stops Cache Refresh from following redirects into the O Series web UI, gives users a Vertex Product Support message, and records the redirect evidence in the always-on app log.",
-    "published_at":  "2026-11-23",
-    "html_url":  "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.6.7",
+    "version":  "1.6.9",
+    "installer_url":  "https://github.com/brandongiotta/LogLens-releases/releases/download/v1.6.9/LogLens_for_O_Series_Setup_1_6_9.msi",
+    "notes":  "What\u0027s new in 1.6.9:\n- Adds an opt-in Local MCP service under Settings \u003e AI, with a bundled helper that lets compatible ChatGPT and Claude desktop sessions search saved O Series connections.\n- Lets the local MCP helper list connection aliases and accessible partitions, check Transaction Dump status, list log inventory, and save a requested log to the configured download folder.\n- Reuses unchanged logs across searches with an on-demand in-memory cache and records search timings and cache counts in a separate service log.\n- Adds Local MCP setup and test instructions for ChatGPT and Claude Desktop to the in-app User Guide.",
+    "published_at":  "2026-12-04",
+    "html_url":  "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.6.9",
     "changelog_url":  "https://raw.githubusercontent.com/brandongiotta/LogLens-releases/main/changelog.json"
 }
