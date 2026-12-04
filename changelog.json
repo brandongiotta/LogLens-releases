@@ -2,6 +2,27 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "1.6.9",
+      "tag": "v1.6.9",
+      "html_url": "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.6.9",
+      "notes": [
+        "Adds an opt-in Local MCP service under Settings > AI, with a bundled helper that lets compatible ChatGPT and Claude desktop sessions search saved O Series connections.",
+        "Lets the local MCP helper list connection aliases and accessible partitions, check Transaction Dump status, list log inventory, and save a requested log to the configured download folder.",
+        "Reuses unchanged logs across searches with an on-demand in-memory cache and records search timings and cache counts in a separate service log.",
+        "Adds Local MCP setup and test instructions for ChatGPT and Claude Desktop to the in-app User Guide."
+      ]
+    },
+    {
+      "version": "1.6.8",
+      "tag": "v1.6.8",
+      "html_url": "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.6.8",
+      "notes": [
+        "Returns control promptly when a search is cancelled during file loading, even while a log download is still finishing in the background.",
+        "Keeps scoped searches from waiting on a full-partition prefetch that includes unrelated files.",
+        "Adds per-file download and indexing timings to opt-in diagnostics for slow log searches."
+      ]
+    },
+    {
       "version": "1.6.7",
       "tag": "v1.6.7",
       "published_at": "2026-11-23T00:00:00Z",
