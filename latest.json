@@ -1,8 +1,8 @@
 {
-    "version":  "1.6.9",
-    "installer_url":  "https://github.com/brandongiotta/LogLens-releases/releases/download/v1.6.9/LogLens_for_O_Series_Setup_1_6_9.msi",
-    "notes":  "What\u0027s new in 1.6.9:\n- Adds an opt-in Local MCP service under Settings \u003e AI, with a bundled helper that lets compatible ChatGPT and Claude desktop sessions search saved O Series connections.\n- Lets the local MCP helper list connection aliases and accessible partitions, check Transaction Dump status, list log inventory, and save a requested log to the configured download folder.\n- Reuses unchanged logs across searches with an on-demand in-memory cache and records search timings and cache counts in a separate service log.\n- Adds Local MCP setup and test instructions for ChatGPT and Claude Desktop to the in-app User Guide.",
-    "published_at":  "2026-12-04",
-    "html_url":  "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.6.9",
+    "version":  "1.7.1",
+    "installer_url":  "https://github.com/brandongiotta/LogLens-releases/releases/download/v1.7.1/LogLens_for_O_Series_Setup_1_7_1.msi",
+    "notes":  "What\u0027s new in 1.7.1:\n- Adds Add to Codex and Add to Claude Desktop buttons under Tools \u003e Settings \u003e AI \u003e Local MCP.\n- Detects packaged Claude Desktop profiles and places mcpServers first in the Claude configuration file.",
+    "published_at":  "2026-12-09",
+    "html_url":  "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.7.1",
     "changelog_url":  "https://raw.githubusercontent.com/brandongiotta/LogLens-releases/main/changelog.json"
 }
