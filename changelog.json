@@ -2,6 +2,26 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "1.7.1",
+      "tag": "v1.7.1",
+      "html_url": "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.7.1",
+      "notes": [
+        "Adds Add to Codex and Add to Claude Desktop buttons under Tools > Settings > AI > Local MCP.",
+        "Detects packaged Claude Desktop profiles and places mcpServers first in the Claude configuration file."
+      ]
+    },
+    {
+      "version": "1.7.0",
+      "tag": "v1.7.0",
+      "html_url": "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.7.0",
+      "notes": [
+        "Adds MCP transaction research and what-if simulations with journal posting disabled, including registration and purchase-order usage changes.",
+        "Scopes MCP transaction searches by date or filename and offers file selection when more than five eligible logs remain.",
+        "Adds MCP request IDs and client identification for tracing searches and simulations in mcp_service.log.",
+        "Migrates legacy app.log and service.log during installation while preserving any existing destination logs."
+      ]
+    },
+    {
       "version": "1.6.9",
       "tag": "v1.6.9",
       "html_url": "https://github.com/brandongiotta/LogLens-releases/releases/tag/v1.6.9",
